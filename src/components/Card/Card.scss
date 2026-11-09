@@ -1,0 +1,60 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.movie-card {
+  @include card();
+  padding-bottom: 10px;
+
+  img {
+    @include image(175px);
+  }
+
+  h3 {
+    font-size: 12px;
+    padding: 10px 10px 5px;
+    min-height: 43px;
+  }
+
+  p {
+    color: $gray;
+    font-size: 10px;
+    padding: 0 10px;
+  }
+
+  .rating {
+    @include flex();
+    color: $red;
+    font-size: 14px;
+    padding: 12px 10px;
+
+    span {
+      color: $gray;
+      border: 1px solid #555;
+      border-radius: 4px;
+      padding: 2px 5px;
+      font-size: 10px;
+    }
+  }
+
+  button {
+    @include button();
+    width: calc(100% - 20px);
+    margin: 0 10px;
+    padding: 10px;
+    font-size: 11px;
+
+    &:hover {
+      background: #ff1825;
+    }
+  }
+
+  .date {
+    padding-top: 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  .movie-card img {
+    height: 200px;
+  }
+}

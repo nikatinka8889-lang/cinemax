@@ -1,0 +1,88 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.content {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.movies {
+  padding: 28px 0;
+}
+
+.section-heading {
+  @include flex();
+  margin-bottom: 15px;
+
+  h2 {
+    font-size: 25px;
+  }
+
+  a {
+    color: $red;
+    font-size: 12px;
+    font-weight: bold;
+  }
+}
+
+.comfort {
+  height: 205px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #333;
+  border-radius: 12px;
+
+  img {
+    @include image(100%);
+  }
+
+  .comfort-content {
+    position: absolute;
+    top: 25px;
+    left: 28px;
+
+    h2 {
+      font-size: 25px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: $gray;
+      font-size: 13px;
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+  }
+}
+
+.upcoming {
+  padding-bottom: 30px;
+
+  .movie-card {
+    padding-bottom: 12px;
+
+    img {
+      height: 140px;
+    }
+
+    h3 {
+      min-height: 30px;
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .content {
+    margin: 0 25px;
+  }
+}
+
+@media (max-width: 700px) {
+  .content {
+    margin: 0 15px;
+  }
+
+  .comfort {
+    height: 220px;
+  }
+}

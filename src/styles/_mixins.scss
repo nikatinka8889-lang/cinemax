@@ -1,0 +1,32 @@
+@use './variables' as *;
+
+@mixin flex($justify: space-between, $align: center) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+@mixin button($bg: $red) {
+  background: $bg;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  padding: 12px 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@mixin card {
+  background: #11151b;
+  border: 1px solid #292d33;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+}
+
+@mixin image($height) {
+  width: 100%;
+  height: $height;
+  object-fit: cover;
+  display: block;
+}
