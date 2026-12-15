@@ -1,9 +1,10 @@
 import React from "react";
-import MoveList from "../components/MoveList/MoveList";
+import MoveList from "../../components/MoveList/MoveList";
 import './Home.scss'
 export default function Home() {
   return (
     <>
+    
       <section className="movies">
         <article className="section-heading">
           <h2>Сейчас в кино</h2>

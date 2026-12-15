@@ -1,23 +1,23 @@
-import "./App.scss";
-import Footer from "./components/Footer/Footer";
-import Header from "./components/Header/Header";
-import Hero from "./components/Hero/Hero";
-import Home from "./Pages/Home";
+import { Outlet, useLocation } from 'react-router'
+import Header from './components/Header/Header'
+import Footer from './components/Footer/Footer'
+import Hero from './components/Hero/Hero'
+import './App.scss'
 
-
-function App() {
-
+export default function Layout() {
+  const location = useLocation()
 
   return (
     <div className="cinemax">
-    <Header/>
-    <Hero/>
-    <main className="content">
-    <Home/>
-    </main>
-    <Footer/>
-    </div>
-  );
-}
+      <Header />
 
-export default App;
+      {location.pathname === '/' && <Hero />}
+
+      <main className="content">
+        <Outlet />
+      </main>
+
+      <Footer />
+    </div>
+  )
+}

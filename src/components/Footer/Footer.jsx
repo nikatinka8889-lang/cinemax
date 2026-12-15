@@ -1,4 +1,5 @@
 import React from 'react'
+import { NavLink } from 'react-router-dom'
 import './Footer.scss'
 
 export default function Footer() {
@@ -6,9 +7,9 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-content">
         <section>
-          <a href="#" className="logo">
+          <NavLink to="/" className="logo">
             CINE<span>MAX</span>
-          </a>
+          </NavLink>
           <p>
             Современный кинотеатр
             <br />
@@ -19,18 +20,18 @@ export default function Footer() {
         <nav className="nav">
           <h3>Навигация</h3>
           <ul>
-            <li><a href="#">Фильмы</a></li>
-            <li><a href="#">Расписание</a></li>
-            <li><a href="#">О кинотеатре</a></li>
+            <li><NavLink to="#">Фильмы</NavLink></li>
+            <li><NavLink to="#">Расписание</NavLink></li>
+            <li><NavLink to="about">О кинотеатре</NavLink></li>
           </ul>
         </nav>
 
         <article>
           <h3>Покупателям</h3>
-          <a href="#">Билеты и абонементы</a>
-          <a href="#">Правила посещения</a>
-          <a href="#">Акции и скидки</a>
-          <a href="#">FAQ</a>
+          <NavLink to="#">Билеты и абонементы</NavLink>
+          <NavLink to="#">Правила посещения</NavLink>
+          <NavLink to="#">Акции и скидки</NavLink>
+          <NavLink to="faq">FAQ</NavLink>
         </article>
 
         <article>
